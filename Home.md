@@ -1,0 +1,1 @@
+This fork is primarily for use by ERS and on the greenriver branch. It adds support for batch contact requests by ID (which the code implied was broken, but which currently appears to work fine).
